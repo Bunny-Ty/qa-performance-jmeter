@@ -37,11 +37,11 @@ Out of scope: functional and security testing, network latency, any publicly hos
 
 | Type | Goal | Where it runs |
 |---|---|---|
-| Smoke | Check that the script and the application work with one user | Local and CI |
+| Smoke | Check that the script and the application work with one user per group | Local and CI |
 | Load | Measure behaviour under expected load | Local and CI |
 | Stress | Increase users until response time or errors become unacceptable | Local only |
 
-The workload model, scenarios and thresholds are defined in a separate document.
+The workload model, scenarios and thresholds are defined in the [workload model](workload-model.md).
 
 ## 5. Metrics
 
