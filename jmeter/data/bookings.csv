@@ -1,0 +1,21 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+Alex,Test,460,true,2027-03-01,2027-03-03,Breakfast
+Binh,Sample,550,false,2027-03-04,2027-03-05,Dinner
+Chris,Demo,140,true,2027-03-07,2027-03-12,Late checkout
+Dana,Mock,170,false,2027-03-10,2027-03-13,Extra pillow
+Emi,Test,790,true,2027-03-13,2027-03-14,None
+Finn,Sample,690,false,2027-03-16,2027-03-18,Breakfast
+Gia,Demo,90,true,2027-03-19,2027-03-20,Dinner
+Hugo,Mock,600,false,2027-03-22,2027-03-26,Late checkout
+Iris,Test,130,true,2027-03-25,2027-03-27,Extra pillow
+Jamie,Sample,160,false,2027-03-28,2027-04-02,None
+Kai,Demo,590,true,2027-03-31,2027-04-01,Breakfast
+Lena,Mock,770,false,2027-04-03,2027-04-04,Dinner
+Minh,Test,330,true,2027-04-06,2027-04-11,Late checkout
+Noor,Sample,120,false,2027-04-09,2027-04-14,Extra pillow
+Omar,Demo,790,true,2027-04-12,2027-04-16,None
+Pia,Mock,110,false,2027-04-15,2027-04-17,Breakfast
+Quinn,Test,100,true,2027-04-18,2027-04-23,Dinner
+Rosa,Sample,220,false,2027-04-21,2027-04-24,Late checkout
+Sam,Demo,580,true,2027-04-24,2027-04-26,Extra pillow
+Tara,Mock,740,false,2027-04-27,2027-04-28,None
