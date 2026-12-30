@@ -17,6 +17,8 @@ Each user waits a random 1 to 3 seconds between requests.
 
 Every Manage iteration deletes the booking it created, so the amount of data stays about the same during a run.
 
+Browse users only read the 10 bookings that exist when the application starts, so they never ask for a booking that a Manage user has just deleted.
+
 ## 3. Scenarios
 
 | Scenario | Virtual users (Browse + Manage) | Duration |
